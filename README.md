@@ -45,3 +45,12 @@ Suggested attribution: "Hanoi ticket prices dataset by Revoucher (revoucher.vn),
 ## Disclaimer
 
 Prices change. This dataset reflects official list prices as verified on the `checked_date` of each row and is provided for information only. Always confirm the current price with the operator before travelling or publishing.
+
+## Kênh chính thức
+
+- [Tất cả kênh Revoucher](https://revoucher.neocities.org/channels.html)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.35436559
+- Cẩm nang Hà Nội: https://revoucher.vn/du-lich-ha-noi-mot-minh
+
+
+
